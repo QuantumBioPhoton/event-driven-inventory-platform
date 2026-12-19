@@ -1,0 +1,77 @@
+{
+  "events": [
+    {
+      "event_type": "StockReceived",
+      "version": 1,
+      "warehouse": "RDU"
+    },
+    {
+      "event_type": "StockReceived",
+      "version": 1,
+      "warehouse": "CLT"
+    },
+    {
+      "event_type": "InventoryReserved",
+      "version": 2,
+      "warehouse": "RDU"
+    },
+    {
+      "event_type": "InventoryReserved",
+      "version": 3,
+      "warehouse": "RDU"
+    },
+    {
+      "event_type": "InventoryShipped",
+      "version": 4,
+      "warehouse": "RDU"
+    },
+    {
+      "event_type": "InventoryReleased",
+      "version": 5,
+      "warehouse": "RDU"
+    }
+  ],
+  "repeated_command_same_event": true,
+  "rejected_command": "Insufficient available inventory",
+  "projection_before_delivery": [],
+  "published": 6,
+  "processed": 6,
+  "write_model": [
+    {
+      "warehouse": "CLT",
+      "sku": "VALVE-34",
+      "on_hand": 10,
+      "reserved": 0,
+      "version": 1,
+      "available": 10
+    },
+    {
+      "warehouse": "RDU",
+      "sku": "VALVE-34",
+      "on_hand": 17,
+      "reserved": 0,
+      "version": 5,
+      "available": 17
+    }
+  ],
+  "availability_view": [
+    {
+      "aggregate_id": "[\"CLT\",\"VALVE-34\"]",
+      "warehouse": "CLT",
+      "sku": "VALVE-34",
+      "on_hand": 10,
+      "reserved": 0,
+      "version": 1,
+      "available": 10
+    },
+    {
+      "aggregate_id": "[\"RDU\",\"VALVE-34\"]",
+      "warehouse": "RDU",
+      "sku": "VALVE-34",
+      "on_hand": 17,
+      "reserved": 0,
+      "version": 5,
+      "available": 17
+    }
+  ]
+}

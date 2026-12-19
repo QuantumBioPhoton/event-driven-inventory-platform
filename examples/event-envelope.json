@@ -1,0 +1,17 @@
+{
+  "event_id": "3a2ad967-d059-4d0d-96b6-7a2d2d7d9840",
+  "event_type": "InventoryReserved",
+  "schema_version": 1,
+  "aggregate_id": "[\"RDU\",\"VALVE-34\"]",
+  "aggregate_version": 2,
+  "occurred_at": "2026-01-12T14:02:00+00:00",
+  "causation_id": "c3",
+  "payload": {
+    "warehouse": "RDU",
+    "sku": "VALVE-34",
+    "quantity": 8,
+    "reservation_id": "r1",
+    "on_hand": 25,
+    "reserved": 8
+  }
+}
